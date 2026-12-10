@@ -74,7 +74,7 @@ Stripe, PayPal & crypto payments
 
 <img src="https://teemob.net/apple-touch-icon.png" width="80" alt="TeeMob">
 
-Mobile automation client with a script platform
+Mobile emulation bot
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![egui](https://img.shields.io/badge/egui-24292f?style=flat-square)
@@ -105,9 +105,9 @@ Mobile automation client with a script platform
 
 Desktop client in Rust that runs the mobile game in local emulators
 <br>
-Windows and macOS (Apple silicon)
+Windows, Linux, and macOS (Apple silicon)
 <br>
-Scripts in Java against a public plugin API
+Scripts and runtime API in Java
 <br>
 A private repository per script writer, with reviewed releases
 <br>
