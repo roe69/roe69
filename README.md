@@ -17,9 +17,7 @@
 
 <img src="roelite.webp" width="80" alt="RoeLite">
 
-Full-stack desktop application ecosystem
-
-`200+ OSRS plugins` · `1000+ active users` · `700K+ lines of code` · `~30K commits since 2024`
+200+ RuneLite plugins · 1000+ active users · 700K+ lines of code · ~35K commits since 2024
 
 ![Java](https://img.shields.io/badge/Java_8_%7C_11_%7C_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
