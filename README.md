@@ -150,6 +150,8 @@ Your year wrapped up, for any player or Wise Old Man group
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![WebGL2](https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white)
+![Web Audio](https://img.shields.io/badge/Web_Audio-24292f?style=flat-square)
+![IndexedDB](https://img.shields.io/badge/IndexedDB-24292f?style=flat-square)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
