@@ -115,7 +115,7 @@ Discord bot for role sync and login codes
 
 ---
 
-### [OSRS Boss Simulator](https://roe69.github.io/osrs-boss-simulator/)
+### [OSRS Boss Simulator](https://github.com/roe69/osrs-boss-simulator)
 
 <img src="https://raw.githubusercontent.com/roe69/osrs-boss-simulator/main/docs/logo.svg" width="80" alt="OSRS Boss Simulator">
 
@@ -138,7 +138,32 @@ Practice mode that jumps to a phase or a single mechanic
 <br>
 Every fight recorded, with replay, scrubbing and export
 <br>
-[Open source](https://github.com/roe69/osrs-boss-simulator) under the MIT licence
+Open source under the MIT licence with attribution
+
+---
+
+### [OSRS Recap](https://github.com/roe69/osrs-recap)
+
+<img src="https://raw.githubusercontent.com/roe69/osrs-recap/main/public/icon.svg" width="80" alt="OSRS Recap">
+
+Your year wrapped up, for any player or Wise Old Man group
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![WebGL2](https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+Reads Wise Old Man or CrystalMathLabs: no account, no login
+<br>
+XP, levels, best days, top skills, clues and milestones
+<br>
+Your top bosses fought on a 3D stage from the OSRS Boss Simulator
+<br>
+Group recaps with the MVP, top bossers and competitions
+<br>
+Shareable links and game music
+<br>
+Open source under the MIT licence with attribution
 
 ---
 
@@ -171,6 +196,8 @@ Claude Code, Codex CLI, Gemini CLI, API and local models
 Built-in MCP server, terminal and browser panes
 <br>
 Installers and auto-updates for Windows, macOS and Linux
+<br>
+Open source under the MIT licence
 
 ---
 
@@ -204,6 +231,8 @@ Editable annotations: shapes, arrows, highlighter, pixelate and text
 Region recording to MP4 or GIF
 <br>
 HDR-aware colour picker and multi-monitor support
+<br>
+Open source under the MIT licence
 
 ---
 
@@ -230,6 +259,8 @@ Passwords, expiry, download caps and burn-after-download per share
 In-browser preview for images, video, audio, PDFs and code
 <br>
 Admin panel, API keys and two-factor login
+<br>
+Open source under the MIT licence
 
 ---
 
