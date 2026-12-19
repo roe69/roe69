@@ -197,7 +197,7 @@ Built-in MCP server, terminal and browser panes
 <br>
 Installers and auto-updates for Windows, macOS and Linux
 <br>
-Open source under the MIT licence
+Open source under the MIT licence with attribution
 
 ---
 
@@ -232,7 +232,7 @@ Region recording to MP4 or GIF
 <br>
 HDR-aware colour picker and multi-monitor support
 <br>
-Open source under the MIT licence
+Open source under the MIT licence with attribution
 
 ---
 
@@ -260,7 +260,7 @@ In-browser preview for images, video, audio, PDFs and code
 <br>
 Admin panel, API keys and two-factor login
 <br>
-Open source under the MIT licence
+Open source under the MIT licence with attribution
 
 ---
 
